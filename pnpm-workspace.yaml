@@ -2,3 +2,6 @@ packages:
   - "apps/*"
   - "packages/*"
   - "examples/**/*"
+
+overrides:
+  postcss@<8.5.23: ^8.5.23
